@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CalculadoraIMC</string>
+    <string name="calcular">Calcular</string>
+    <string name="h_txt">Altura (cm)</string>
+    <string name="p_txt">Peso (kg)</string>
+    <string name="calculadora_de_imc">Calculadora de IMC</string>
+</resources>
